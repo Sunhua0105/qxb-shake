@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: qxb-shake
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: echo no-build-needed
+    startCommand: node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 20.18.0

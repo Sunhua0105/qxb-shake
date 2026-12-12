@@ -1,0 +1,13 @@
+{
+  "name": "qxb-shake-lottery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "勤学邦摇奖器 · 双端摇一摇 PK（云部署版）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
